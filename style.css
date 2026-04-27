@@ -1,0 +1,42 @@
+/*fonte importada do google fonts, usando o import url e colocando na primeira linha para não perder*/
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap'); /*caveat e pt serif static*/
+@import url('https://fonts.cdnfonts.com/css/ryzes'); /*cyberpunk font /ryzes*/
+@import url('https://fonts.cdnfonts.com/css/frenpunk'); /*cybepunk font para parágrafo/frenpunk*/
+
+
+
+/*Reset básico*/
+
+*{
+     box-sizing: border-box; /*usado para ativar o box model*/
+     margin: 0%; /*altera o espaçamento da borda exterior (usei pra zerar)*/
+     padding: 0%; /*esse aqui é pra espaçamento interior*/
+}
+h1{
+    font-family: "Caveat", cursive;  /*font family altera o tipo da fonte*/
+    font-optical-sizing: auto;
+    font-weight: 400px;
+    font-style: normal;
+    font-size: 60px;
+    text-align: center;
+}
+p{
+    font-family: "PT Serif", serif;
+    font-weight: 400px; /*font weight altera a espessura da fonte*/
+    font-style: normal;
+    font-size: 18px;
+}
+h2{
+    text-align: center;
+    font-size: 60px;
+    font-family: 'Ryzes', sans-serif;     
+    color: yellow;                         
+}
+#cyberpunk{
+    font-family: 'FrenpunK', sans-serif; /*fonte importada do csn fonts, tendo seu link de import colocado na parte de cima do arquivo e sua familia colocada aqui*/
+    font-size: 22px;    
+    font-weight: lighter;                                       
+}
+body{
+    background-color: blue;
+}
